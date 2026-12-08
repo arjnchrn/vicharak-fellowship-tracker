@@ -77,6 +77,15 @@
       "for_type": ""
     },
     {
+      "type": "Linkedin",
+      "points": 40,
+      "title": "Vicharak Merchandise",
+      "link": "https://www.linkedin.com/posts/amaan-pathan-127bb0263_proud-to-be-part-of-the-vicharak-student-ugcPost-7535776998347055105-wVLi/",
+      "date": "2026-12-08",
+      "file": "Amaan_Pathan_Linkedin_2026-12-08.json",
+      "for_type": ""
+    },
+    {
       "type": "Project",
       "points": 70,
       "title": "Shrike-Fi Three-Phase SPWM Inverter",
@@ -110,6 +119,15 @@
       "link": "https://x.com/AstroAmaan/status/2119543606319157569",
       "date": "2026-11-09",
       "file": "Amaan_Pathan_X_2026-11-09.json",
+      "for_type": ""
+    },
+    {
+      "type": "X",
+      "points": 40,
+      "title": "Vicharak Merchandise",
+      "link": "https://x.com/AstroAmaan/status/2130011959286464999",
+      "date": "2026-12-08",
+      "file": "Amaan_Pathan_X_2026-12-08.json",
       "for_type": ""
     }
   ],
@@ -227,6 +245,17 @@
       "for_type": ""
     }
   ],
+  "Arjun A": [
+    {
+      "type": "PurchaseProof",
+      "points": 0,
+      "title": "ShrikeFi purchase proof",
+      "link": "https://drive.google.com/file/d/1GxjPxUM5smAFr3xutcloVR6dsncRDj9r/view?usp=sharing",
+      "date": "2026-12-06",
+      "file": "Arjun_A_PurchaseProof_2026-12-06.json",
+      "for_type": ""
+    }
+  ],
   "Dev Kumar Singh": [
     {
       "type": "Diwali project",
@@ -326,6 +355,24 @@
       "link": "https://docs.google.com/document/d/1MP8t0d4zSxcjxD-0ID6zmkhGox1zfDe8YlOHhGU3rw4/edit?usp=sharing",
       "date": "2026-10-09",
       "file": "Nathan_Mathews_Blog_2026-10-09.json",
+      "for_type": ""
+    },
+    {
+      "type": "Bug",
+      "points": 25,
+      "title": "Broken link to deleted Projects/fibonaci_fpga in docs/RP2040vsFPGA.md (#134)",
+      "link": "https://github.com/vicharak-in/shrike/issues/134",
+      "date": "2026-11-30",
+      "file": "Nathan_Mathews_Bug_2026-11-30.json",
+      "for_type": ""
+    },
+    {
+      "type": "Documentation contribution",
+      "points": 30,
+      "title": "vicharak-in/shrike docs (PR #138)",
+      "link": "https://github.com/vicharak-in/shrike/pull/138",
+      "date": "2026-11-30",
+      "file": "Nathan_Mathews_Documentation_contribution_2026-11-30.json",
       "for_type": ""
     },
     {
@@ -485,6 +532,15 @@
       "for_type": ""
     },
     {
+      "type": "Project",
+      "points": 70,
+      "title": "Cloakshrike — pocket VPN router firmware for ShrikeFi (WireGuard, DNS ad/tracker sinkhole, kill switch)",
+      "link": "https://github.com/Geneticscrol/cloakshrike",
+      "date": "2026-11-29",
+      "file": "Saksham_Sud_Project_2026-11-29.json",
+      "for_type": ""
+    },
+    {
       "type": "PurchaseProof",
       "points": 0,
       "title": "Shrike Lite + ShrikeFi purchase proof, Order #6325",
@@ -545,12 +601,30 @@
       "for_type": ""
     },
     {
+      "type": "Blog",
+      "points": 40,
+      "title": "A Music Box in FPGA Logic, With No CPU",
+      "link": "https://ogbox.me/blog/melody.html",
+      "date": "2026-11-26",
+      "file": "Vaibhav_Santosh_Tiwari_Blog_2026-11-26.json",
+      "for_type": ""
+    },
+    {
       "type": "Project",
       "points": 70,
       "title": "Bare-Metal RP2040 Firmware for Shrike Lite (Zero SDK)",
       "link": "https://github.com/orignalbox/shrike-bare-metal",
       "date": "2026-10-29",
       "file": "Vaibhav_Santosh_Tiwari_Project_2026-10-29.json",
+      "for_type": ""
+    },
+    {
+      "type": "Project",
+      "points": 70,
+      "title": "Shrike Melody Box — FPGA Music Player with No CPU",
+      "link": "https://github.com/orignalbox/shrike-melody-box",
+      "date": "2026-11-26",
+      "file": "Vaibhav_Santosh_Tiwari_Project_2026-11-26.json",
       "for_type": ""
     },
     {

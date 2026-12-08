@@ -11,7 +11,7 @@ gets closed and you score 0 for it.
 > (new peripherals, real-world use, custom toolchain, your own docs) and say so
 > in the PR description.
 
-## 1. Projects already accepted in this program (12)
+## 1. Projects already accepted in this program (14)
 
 | Fellow | Project | Link |
 |---|---|---|
@@ -22,9 +22,11 @@ gets closed and you score 0 for it.
 | Nathan Mathews | Tiny ILA for Shrike | https://github.com/Deagle2/shrike-traces |
 | Revand Pradeep | Shrike-Sentinel | https://docs.google.com/document/d/1DzsEX9RhsuA5Obxm0qkuIky-P2YCXNoWIiYl_c4sDtA/edit?usp=sharing |
 | Rujul Rajeev Rumale | Shrike-TraceRunner: FPGA-Primary PID Line Follower | https://github.com/Rujul-Rumale/Shrike-TraceRunner |
+| Saksham Sud | Cloakshrike — pocket VPN router firmware for ShrikeFi (WireGuard, DNS ad/tracker sinkhole, kill switch) | https://github.com/Geneticscrol/cloakshrike |
 | Saksham Sud | Perch — Passive Environmental Radio Census for ShrikeFi (receive-only 802.11 management-frame auditor) | https://github.com/Geneticscrol/perch |
 | Saksham Sud | ShrikeFi BLE find-my-board tag (iBeacon + Find Me + last-seen map) | https://github.com/Geneticscrol/shrikefi-ble-tag |
 | Vaibhav Santosh Tiwari | Bare-Metal RP2040 Firmware for Shrike Lite (Zero SDK) | https://github.com/orignalbox/shrike-bare-metal |
+| Vaibhav Santosh Tiwari | Shrike Melody Box — FPGA Music Player with No CPU | https://github.com/orignalbox/shrike-melody-box |
 | yatharth vishwa | ESP32-AndroidHID-Agent | https://github.com/yatharthvishwa/ESP32-AndroidHID-Agent |
 | yatharth vishwa | OTA support for ShrikeFi's FPGA | https://github.com/yatharthvishwa/ShrikeFi_FPGAOTA |
 

@@ -108,19 +108,19 @@ Points = number of accepted links x points for that type. Total = sum of all. 25
 
 ## Live Score List (auto-updated on every merge, do not edit below)
 <!-- SCORES_START -->
-_Updated 2026-12-05 10:14 UTC - Threshold 250 - 15/69 with points_
+_Updated 2026-12-08 12:30 UTC - Threshold 250 - 15/69 with points_
 
 | Rank | Fellow | GitHub | Kit | Total | Status |
 |---:|---|---|---|---:|---|
-| 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | **400** | ELIGIBLE |
-| 2 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | **360** | ELIGIBLE |
-| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **260** | ELIGIBLE |
-| 4 | [Rujul Rajeev Rumale](allocations/Rujul_Rajeev_Rumale.md) | @rujul-rumale | YES | **150** | BELOW |
-| 5 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **150** | BELOW |
-| 6 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | **140** | BELOW |
-| 7 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **130** | BELOW |
-| 8 | [Adeep AG](allocations/Adeep_AG.md) | @adeep13 | YES | **110** | BELOW |
-| 9 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | **110** | BELOW |
+| 1 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | **440** | ELIGIBLE |
+| 2 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | **400** | ELIGIBLE |
+| 3 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | **260** | ELIGIBLE |
+| 4 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | **260** | ELIGIBLE |
+| 5 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | **210** | BELOW |
+| 6 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | **165** | BELOW |
+| 7 | [Rujul Rajeev Rumale](allocations/Rujul_Rajeev_Rumale.md) | @rujul-rumale | YES | **150** | BELOW |
+| 8 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | **130** | BELOW |
+| 9 | [Adeep AG](allocations/Adeep_AG.md) | @adeep13 | YES | **110** | BELOW |
 | 10 | [Revand Pradeep](allocations/Revand_Pradeep.md) | @revx5 | YES | **110** | BELOW |
 | 11 | [Rudra Das](allocations/Rudra_Das.md) | @dengrao | YES | **100** | BELOW |
 | 12 | [Dev Kumar Singh](allocations/Dev_Kumar_Singh.md) | @2232def | YES | **90** | BELOW |
@@ -140,7 +140,7 @@ Full table: [`SCORES.md`](SCORES.md) · Machine-readable: [`allocations/summary.
 
 ## Projects (auto-updated on every merge, do not edit below)
 <!-- PROJECTS_START -->
-_Updated 2026-12-05 10:14 UTC — 12 approved, 3 in review_
+_Updated 2026-12-08 12:30 UTC — 14 approved, 2 in review_
 
 ### Approved Projects
 | Fellow | Project | Link |
@@ -154,16 +154,17 @@ _Updated 2026-12-05 10:14 UTC — 12 approved, 3 in review_
 | Rujul Rajeev Rumale | Shrike-TraceRunner: FPGA-Primary PID Line Follower | https://github.com/Rujul-Rumale/Shrike-TraceRunner |
 | Saksham Sud | ShrikeFi BLE find-my-board tag (iBeacon + Find Me + last-seen map) | https://github.com/Geneticscrol/shrikefi-ble-tag |
 | Saksham Sud | Perch — Passive Environmental Radio Census for ShrikeFi (receive-only 802.11 management-frame auditor) | https://github.com/Geneticscrol/perch |
+| Saksham Sud | Cloakshrike — pocket VPN router firmware for ShrikeFi (WireGuard, DNS ad/tracker sinkhole, kill switch) | https://github.com/Geneticscrol/cloakshrike |
 | Vaibhav Santosh Tiwari | Bare-Metal RP2040 Firmware for Shrike Lite (Zero SDK) | https://github.com/orignalbox/shrike-bare-metal |
+| Vaibhav Santosh Tiwari | Shrike Melody Box — FPGA Music Player with No CPU | https://github.com/orignalbox/shrike-melody-box |
 | yatharth vishwa | OTA support for ShrikeFi's FPGA | https://github.com/yatharthvishwa/ShrikeFi_FPGAOTA |
 | yatharth vishwa | ESP32-AndroidHID-Agent | https://github.com/yatharthvishwa/ESP32-AndroidHID-Agent |
 
 ### In Review (open PRs)
 | Fellow | Project | PR | Opened |
 |---|---|---|---|
+| Arjun A | maunaShrike sEMG based silent speech detection on the ShrikeFi | PR #135 | 2026-12-06 |
 | Harshit Kumar Sharma | ShrikeGFX-HDL | PR #125 | 2026-11-25 |
-| Saksham Sud | Cloakshrike (ShrikeFi pocket VPN router) https://github.com/Geneticscrol/cloakshrike | PR #128 | 2026-11-29 |
-| Vaibhav Santosh Tiwari | Shrike Melody Box (FPGA Music Player, No CPU) | PR #126 | 2026-11-26 |
 
 Full list + upstream examples: [docs/PROJECTS.md](docs/PROJECTS.md)
 <!-- PROJECTS_END -->

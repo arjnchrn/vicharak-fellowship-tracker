@@ -1,6 +1,6 @@
-# Submissions by Fellow - 2026-12-05 10:14 UTC
+# Submissions by Fellow - 2026-12-08 12:30 UTC
 
-_Total: 67 accepted submissions across 23/69 fellows_
+_Total: 75 accepted submissions across 24/69 fellows_
 
 ## Adeep AG - 3 submission(s), 110 pts
 - [Linkedin] Geto Web IDE — Browser-Based IDE for Shrike-Lite (2026-10-27) - https://www.linkedin.com/posts/adeep-ag-adi132007_vicharak-opensource-embeddedsystems-ugcPost-7520750863313817600-W9P3/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFXM3gABgrZ5TwsjS5mNu4jNwJArM95rrHQ - 40 pts - `Adeep_AG_Linkedin_2026-10-27.json`
@@ -10,15 +10,17 @@ _Total: 67 accepted submissions across 23/69 fellows_
 ## Aditya Nukala - 1 submission(s), 0 pts
 - [PurchaseProof] Vicharak Fellowship kit Purchase Proof (2026-10-14) - https://drive.google.com/drive/folders/1wtj7Pgt6J6he5JOblPkfnwpEVLV-jZXD?usp=sharing - 0 pts - `Aditya_Nukala_PurchaseProof_2026-10-14.json`
 
-## Amaan Pathan - 8 submission(s), 360 pts
+## Amaan Pathan - 10 submission(s), 440 pts
 - [Blog] PROJ001-SOL01: 3 Inverter SPWM (2026-11-03) - https://amaan-projects.hashnode.dev/proj001-sol01-3-inverter-spwm - 40 pts - `Amaan_Pathan_Blog_2026-11-03.json`
 - [Diwali project] led dimmer (2026-11-11) - https://github.com/Amaan9737/happy-diwali-2026 - 90 pts - `Amaan_Pathan_Diwali_project_2026-11-11.json`
 - [Linkedin] Vicharak Campus Fellowship Kickoff (2026-10-10) - https://www.linkedin.com/posts/amaan-pathan-127bb0263_vicharak-embeddedsystems-fpga-share-7514711558405521408-DsDl/ - 40 pts - `Amaan_Pathan_Linkedin_2026-10-10.json`
 - [Linkedin] My first Verilog (2026-11-09) - https://www.linkedin.com/posts/amaan-pathan-127bb0263_fpga-verilog-vicharak-ugcPost-7525307841080070144-929k/ - 40 pts - `Amaan_Pathan_Linkedin_2026-11-09.json`
+- [Linkedin] Vicharak Merchandise (2026-12-08) - https://www.linkedin.com/posts/amaan-pathan-127bb0263_proud-to-be-part-of-the-vicharak-student-ugcPost-7535776998347055105-wVLi/ - 40 pts - `Amaan_Pathan_Linkedin_2026-12-08.json`
 - [Project] Shrike-Fi Three-Phase SPWM Inverter (2026-10-20) - https://github.com/Amaan9737/shrike-fi-three-phase-spwm-inverter - 70 pts - `Amaan_Pathan_Project_2026-10-20.json`
 - [PurchaseProof] PurchaseProof_pack of 2 ShrikeFi_Amaan Pathan (2026-10-08) - https://drive.google.com/file/d/1UEn-QpIAYLxYL8V42cCf-1WJR7T8QCbP/view?usp=sharing - 0 pts - `Amaan_Pathan_PurchaseProof_2026-10-08.json`
 - [X] Vicharak Campus Fellowship Kickoff (2026-10-10) - https://x.com/AstroAmaan/status/2108955198274379963 - 40 pts - `Amaan_Pathan_X_2026-10-10.json`
 - [X] My first Verilog (2026-11-09) - https://x.com/AstroAmaan/status/2119543606319157569 - 40 pts - `Amaan_Pathan_X_2026-11-09.json`
+- [X] Vicharak Merchandise (2026-12-08) - https://x.com/AstroAmaan/status/2130011959286464999 - 40 pts - `Amaan_Pathan_X_2026-12-08.json`
 
 ## Amrutha M - 1 submission(s), 0 pts
 - [PurchaseProof] Unboxing Vicharak Shrike-Fi (2026-11-08) - https://drive.google.com/file/d/1rfLHI46ZkYroouUPY6lU7rg-J2HjH6f_/view?usp=drive_link - 0 pts - `Amrutha_M__PurchaseProof_2026-11-08.json`
@@ -37,6 +39,9 @@ _Total: 67 accepted submissions across 23/69 fellows_
 ## ANNESTIO PIETY CASTANHA - 2 submission(s), 70 pts
 - [Project] ShrikeFi 16-bit Multicycle CPU (2026-10-12) - https://github.com/apcetc/Vicharak_Campus_Fellowship_APC-/tree/main/PROJECT_1 - 70 pts - `ANNESTIO_PIETY_CASTANHA_Project_2026-10-12.json`
 - [PurchaseProof] Vicharak Kit Purchase Proof (2026-10-03) - https://raw.githubusercontent.com/apcetc/Vicharak_Campus_Fellowship_APC-/main/submissions/purchase_proof/INVOICE_APC.png - 0 pts - `ANNESTIO_PIETY_CASTANHA_PurchaseProof_2026-10-03.json`
+
+## Arjun A - 1 submission(s), 0 pts
+- [PurchaseProof] ShrikeFi purchase proof (2026-12-06) - https://drive.google.com/file/d/1GxjPxUM5smAFr3xutcloVR6dsncRDj9r/view?usp=sharing - 0 pts - `Arjun_A_PurchaseProof_2026-12-06.json`
 
 ## Dev Kumar Singh - 2 submission(s), 90 pts
 - [Diwali project] Lighting control demonstration using relay and shrike-lite (2026-11-16) - https://github.com/2232def/rp2040_relay_led_pattern_controller - 90 pts - `Dev_Kumar_Singh_Project_2026-11-16.json`
@@ -57,8 +62,10 @@ _Total: 67 accepted submissions across 23/69 fellows_
 ## MAJJI BHANU PRAKASH - 1 submission(s), 0 pts
 - [PurchaseProof] PurchaseProof (2026-10-07) - https://drive.google.com/file/d/1CDshSAe84N0fkmZvA8rQyvRSKdjuD4up/view?usp=drivesdk - 0 pts - `MAJJI_BHANU_PRAKASH_Purchaseproof_2026-10-09.json`
 
-## Nathan Mathews - 3 submission(s), 110 pts
+## Nathan Mathews - 5 submission(s), 165 pts
 - [Blog] PRNGs on a Shrike-Lite Devboard (2026-10-09) - https://docs.google.com/document/d/1MP8t0d4zSxcjxD-0ID6zmkhGox1zfDe8YlOHhGU3rw4/edit?usp=sharing - 40 pts - `Nathan_Mathews_Blog_2026-10-09.json`
+- [Bug] Broken link to deleted Projects/fibonaci_fpga in docs/RP2040vsFPGA.md (#134) (2026-11-30) - https://github.com/vicharak-in/shrike/issues/134 - 25 pts - `Nathan_Mathews_Bug_2026-11-30.json`
+- [Documentation contribution] vicharak-in/shrike docs (PR #138) (2026-11-30) - https://github.com/vicharak-in/shrike/pull/138 - 30 pts - `Nathan_Mathews_Documentation_contribution_2026-11-30.json`
 - [Project] Tiny ILA for Shrike (2026-10-21) - https://github.com/Deagle2/shrike-traces - 70 pts - `Nathan_Mathews_Project_2026-10-21.json`
 - [PurchaseProof] Purchase proof - Shrike Lite, Order #3967 (2026-10-03) - https://drive.google.com/file/d/146DsJhh7G3UF64aGUQF1zYtZObXwhnUl/view - 0 pts - `Nathan_Mathews_PurchaseProof_2026-10-03.json`
 
@@ -84,9 +91,10 @@ _Total: 67 accepted submissions across 23/69 fellows_
 - [PurchaseProof] Vicharak Kit Purchase Proof (2026-10-20) - https://drive.google.com/drive/folders/14tWHuu1n-5U8KMOqeQ7zrWIszjdGWbXe?usp=sharing - 0 pts - `Rujul_Rajeev_Rumale_PurchaseProof_2026-10-20.json`
 - [X] X Fellowship Announcement draft First post (2026-10-21) - https://docs.google.com/document/d/1Rvc4D2nGtCmJ6Kf41bTGzvQwnRWxOxn54YWQSsxgKlQ/edit?usp=sharing - 40 pts - `Rujul_Rajeev_Rumale_X_2026-10-21.json`
 
-## Saksham Sud - 3 submission(s), 140 pts
+## Saksham Sud - 4 submission(s), 210 pts
 - [Project] ShrikeFi BLE find-my-board tag (iBeacon + Find Me + last-seen map) (2026-10-06) - https://github.com/Geneticscrol/shrikefi-ble-tag - 70 pts - `Saksham_Sud_Project_2026-10-06.json`
 - [Project] Perch — Passive Environmental Radio Census for ShrikeFi (receive-only 802.11 management-frame auditor) (2026-10-13) - https://github.com/Geneticscrol/perch - 70 pts - `Saksham_Sud_Project_2026-10-13.json`
+- [Project] Cloakshrike — pocket VPN router firmware for ShrikeFi (WireGuard, DNS ad/tracker sinkhole, kill switch) (2026-11-29) - https://github.com/Geneticscrol/cloakshrike - 70 pts - `Saksham_Sud_Project_2026-11-29.json`
 - [PurchaseProof] Shrike Lite + ShrikeFi purchase proof, Order #6325 (2026-10-05) - https://raw.githubusercontent.com/Geneticscrol/vicharak-fellowship-tracker/proof-assets/proofs/Saksham_Sud_proof.png - 0 pts - `Saksham_Sud_PurchaseProof_2026-10-05.json`
 
 ## Shreya Veni - 3 submission(s), 65 pts
@@ -97,9 +105,11 @@ _Total: 67 accepted submissions across 23/69 fellows_
 ## Sumit Maheshwari - 1 submission(s), 0 pts
 - [PurchaseProof] Just got a brand new development board from Vicharak (2026-10-06) - https://lnkd.in/p/gFtzT9YD - 0 pts - `Sumit_Maheshwari_PurchaseProof_2026-10-06.json`
 
-## Vaibhav Santosh Tiwari - 4 submission(s), 150 pts
+## Vaibhav Santosh Tiwari - 6 submission(s), 260 pts
 - [Blog] Bare-Metal Firmware on the RP2040 Without the Pico SDK (2026-11-21) - https://ogbox.me/blog/baremetal.html - 40 pts - `Vaibhav_Santosh_Tiwari_Blog_2026-11-21.json`
+- [Blog] A Music Box in FPGA Logic, With No CPU (2026-11-26) - https://ogbox.me/blog/melody.html - 40 pts - `Vaibhav_Santosh_Tiwari_Blog_2026-11-26.json`
 - [Project] Bare-Metal RP2040 Firmware for Shrike Lite (Zero SDK) (2026-10-29) - https://github.com/orignalbox/shrike-bare-metal - 70 pts - `Vaibhav_Santosh_Tiwari_Project_2026-10-29.json`
+- [Project] Shrike Melody Box — FPGA Music Player with No CPU (2026-11-26) - https://github.com/orignalbox/shrike-melody-box - 70 pts - `Vaibhav_Santosh_Tiwari_Project_2026-11-26.json`
 - [PurchaseProof] Purchase proof - Shrike Lite, Order #6489 (2026-10-03) - https://raw.githubusercontent.com/orignalbox/vicharak-fellowship-tracker/proof-assets/Vaibhav_Santosh_Tiwari_proof.png - 0 pts - `Vaibhav_Santosh_Tiwari_PurchaseProof_2026-10-03.json`
 - [X] Vicharak Shrike Lite Unboxing & Packaging First Impressions (2026-10-11) - https://x.com/imnot_linear/status/2109241369109909789 - 40 pts - `Vaibhav_Santosh_Tiwari_X_2026-10-11.json`
 

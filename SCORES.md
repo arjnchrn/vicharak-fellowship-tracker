@@ -1,18 +1,18 @@
-# Fellowship Scores - 2026-12-05 10:14 UTC
+# Fellowship Scores - 2026-12-08 12:30 UTC
 
 Threshold: 250 (ELIGIBLE >= 250)
 
 | Rank | Fellow | GitHub | Kit | Project | LinkedIn | Blog | X | Workshop | Other | Total | Status |
 |---:|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 1 | 0 | 3 | 3 | 0 | 1 | **400** | ELIGIBLE |
-| 2 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | 1 | 2 | 1 | 2 | 0 | 1 | **360** | ELIGIBLE |
-| 3 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 2 | 3 | 0 | 0 | 0 | 0 | **260** | ELIGIBLE |
-| 4 | [Rujul Rajeev Rumale](allocations/Rujul_Rajeev_Rumale.md) | @rujul-rumale | YES | 1 | 1 | 0 | 1 | 0 | 0 | **150** | BELOW |
-| 5 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | 1 | 0 | 1 | 1 | 0 | 0 | **150** | BELOW |
-| 6 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | 2 | 0 | 0 | 0 | 0 | 0 | **140** | BELOW |
-| 7 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | 0 | 0 | 1 | 1 | 0 | 1 | **130** | BELOW |
-| 8 | [Adeep AG](allocations/Adeep_AG.md) | @adeep13 | YES | 1 | 1 | 0 | 0 | 0 | 0 | **110** | BELOW |
-| 9 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | 1 | 0 | 1 | 0 | 0 | 0 | **110** | BELOW |
+| 1 | [Amaan Pathan](allocations/Amaan_Pathan.md) | @amaan9737 | YES | 1 | 3 | 1 | 3 | 0 | 1 | **440** | ELIGIBLE |
+| 2 | [Ankit raj](allocations/Ankit_raj.md) | @ankitra-j | YES | 1 | 0 | 3 | 3 | 0 | 1 | **400** | ELIGIBLE |
+| 3 | [Vaibhav Santosh Tiwari](allocations/Vaibhav_Santosh_Tiwari.md) | @orignalbox | YES | 2 | 0 | 2 | 1 | 0 | 0 | **260** | ELIGIBLE |
+| 4 | [yatharth vishwa](allocations/yatharth_vishwa.md) | @yatharthvishwa | YES | 2 | 3 | 0 | 0 | 0 | 0 | **260** | ELIGIBLE |
+| 5 | [Saksham Sud](allocations/Saksham_Sud.md) | @geneticscrol | YES | 3 | 0 | 0 | 0 | 0 | 0 | **210** | BELOW |
+| 6 | [Nathan Mathews](allocations/Nathan_Mathews.md) | @deagle2 | YES | 1 | 0 | 1 | 0 | 0 | 2 | **165** | BELOW |
+| 7 | [Rujul Rajeev Rumale](allocations/Rujul_Rajeev_Rumale.md) | @rujul-rumale | YES | 1 | 1 | 0 | 1 | 0 | 0 | **150** | BELOW |
+| 8 | [Harshit Kumar Sharma](allocations/Harshit_Kumar_Sharma.md) | @harshit2387 | YES | 0 | 0 | 1 | 1 | 0 | 1 | **130** | BELOW |
+| 9 | [Adeep AG](allocations/Adeep_AG.md) | @adeep13 | YES | 1 | 1 | 0 | 0 | 0 | 0 | **110** | BELOW |
 | 10 | [Revand Pradeep](allocations/Revand_Pradeep.md) | @revx5 | YES | 1 | 1 | 0 | 0 | 0 | 0 | **110** | BELOW |
 | 11 | [Rudra Das](allocations/Rudra_Das.md) | @dengrao | YES | 0 | 0 | 0 | 0 | 0 | 2 | **100** | BELOW |
 | 12 | [Dev Kumar Singh](allocations/Dev_Kumar_Singh.md) | @2232def | YES | 0 | 0 | 0 | 0 | 0 | 1 | **90** | BELOW |
@@ -29,7 +29,7 @@ Threshold: 250 (ELIGIBLE >= 250)
 | 23 | [Anusheel Singh](allocations/Anusheel_Singh.md) | @anusheelsingh12 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 24 | [Arafat Babar](allocations/Arafat_Babar.md) | @arafatbabar | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 25 | [Arijit Ghosh](allocations/Arijit_Ghosh.md) | @ari-jit | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
-| 26 | [Arjun A](allocations/Arjun_A.md) | @arjnchrn | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
+| 26 | [Arjun A](allocations/Arjun_A.md) | @arjnchrn | YES | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 27 | [Arush Dwivedi](allocations/Arush_Dwivedi.md) | @arushdwivedi11 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 28 | [Aryan Malhotra](allocations/Aryan_Malhotra.md) | @aryan514 | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
 | 29 | [Ashish Kumar Pal](allocations/Ashish_Kumar_Pal.md) | @jipal5212-wq | NO | 0 | 0 | 0 | 0 | 0 | 0 | **0** | BELOW |
